@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cronspeak"
+version = "0.1.0"
+description = "Translate between human-readable schedules and cron expressions"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Marcus", email = "marcus.builds.things@gmail.com"}
+]
+keywords = ["cron", "crontab", "scheduler", "cli", "automation"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: System :: Systems Administration",
+    "Topic :: Utilities",
+]
+requires-python = ">=3.8"
+dependencies = [
+    "click>=8.0",
+    "croniter>=1.3",
+]
+
+[project.urls]
+Homepage = "https://github.com/marcusbuildsthings-droid/cronspeak"
+Repository = "https://github.com/marcusbuildsthings-droid/cronspeak"
+Issues = "https://github.com/marcusbuildsthings-droid/cronspeak/issues"
+
+[project.scripts]
+cronspeak = "cronspeak.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
